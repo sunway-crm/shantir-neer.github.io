@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0a4f4f"><meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes">
+<title>Shantir Neer Accounts</title>
+<meta name="claude:search" content="Mobile-first building accounts app for a flat owners' association: service charge, parking income, expenses, special funds, staff leave, monthly report.">
+<style>
+:root{--bg:#f3f6f6;--card:#fff;--ink:#17262b;--mute:#62757a;--line:#dce5e6;--pri:#0f6b6b;--pri-d:#0a4f4f;--pri-l:#e0f1f0;--red:#b3261e;--red-l:#fdecea;--amb:#8a5a00;--amb-l:#fff3d0;--grn:#1b7a3d;--grn-l:#e3f5e9}
+@media(prefers-color-scheme:dark){:root{--bg:#0f1719;--card:#182326;--ink:#e6eef0;--mute:#93a7ab;--line:#2a393c;--pri:#3fb3b0;--pri-d:#0a3d3d;--pri-l:#1d3a3b;--red:#ff8a80;--red-l:#3a1f1d;--amb:#ffd27a;--amb-l:#3a2f14;--grn:#7bd99a;--grn-l:#173424}}
+*{box-sizing:border-box}html,body{margin:0}
+body{background:var(--bg);color:var(--ink);font:15px/1.4 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Bengali",sans-serif;padding-bottom:calc(72px + env(safe-area-inset-bottom,0px));-webkit-tap-highlight-color:transparent}
+header{background:var(--pri-d);color:#fff;padding:calc(8px + env(safe-area-inset-top,0px)) 12px 8px;display:flex;align-items:center;gap:8px;position:sticky;top:0;z-index:10}
+header b{flex:1;font-size:17px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mp{display:flex;align-items:center;gap:2px;background:rgba(255,255,255,.14);border-radius:10px}
+.mp button{background:none;border:0;color:#fff;font-size:20px;padding:4px 10px;min-height:36px}
+.mp span{min-width:84px;text-align:center;font-weight:600;font-size:14px}
+main{padding:10px;max-width:640px;margin:0 auto}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:12px;margin-bottom:10px}
+h3{margin:0 0 8px;font-size:15px}.sub{color:var(--mute);font-size:13px}
+.kp{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-bottom:10px}
+.kp div{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:10px}
+.kp small{color:var(--mute);font-size:12px;display:block}.kp b{font-size:19px}
+.kp .w{grid-column:1/-1}.kp .big{background:var(--pri-d);color:#fff;border:0}.kp .big small{color:#bfe0de}.kp .big b{font-size:26px}
+.neg{color:var(--red)}.pos{color:var(--grn)}
+.rw{display:flex;align-items:center;gap:8px;padding:9px 0;border-bottom:1px solid var(--line)}.rw:last-child{border:0}
+.rw .g{flex:1;min-width:0}.rw .g small{display:block;color:var(--mute);font-size:12px}.rw .a{font-weight:700;white-space:nowrap}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px}
+.chip{border:1px solid var(--line);border-radius:12px;padding:8px 2px;text-align:center;background:var(--card);color:var(--ink);font-size:15px;font-weight:700;min-height:52px}
+.chip small{display:block;font-weight:400;font-size:11px}
+.chip.p{background:var(--grn-l);color:var(--grn);border-color:transparent}.chip.d{background:var(--red-l);color:var(--red);border-color:transparent}.chip.h{background:var(--amb-l);color:var(--amb);border-color:transparent}
+button{font:inherit;color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:10px;padding:9px 12px;min-height:44px}
+button.pri{background:var(--pri);color:#fff;border-color:var(--pri)}button.dng{color:var(--red)}button.x{min-height:36px;padding:4px 10px}
+.row{display:flex;gap:8px;flex-wrap:wrap}.row>button{flex:1}
+input,select,textarea{font:inherit;width:100%;padding:10px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);min-height:44px;font-size:16px}
+label{display:block;font-size:12px;color:var(--mute);margin-bottom:8px}
+nav{position:fixed;left:0;right:0;bottom:0;background:var(--card);border-top:1px solid var(--line);display:flex;padding:4px 4px calc(4px + env(safe-area-inset-bottom,0px));z-index:20}
+nav button{flex:1;border:0;background:none;display:flex;flex-direction:column;align-items:center;gap:1px;font-size:11px;color:var(--mute);min-height:54px;padding:4px 0;border-radius:12px}
+nav button i{font-style:normal;font-size:21px;line-height:1}nav button.on{color:var(--pri);background:var(--pri-l);font-weight:700}
+.fab{position:fixed;right:16px;bottom:calc(80px + env(safe-area-inset-bottom,0px));width:56px;height:56px;border-radius:50%;font-size:30px;line-height:1;padding:0;z-index:15;box-shadow:0 4px 14px rgba(0,0,0,.3)}
+.ov{position:fixed;inset:0;background:rgba(0,0,0,.5);z-index:50;display:flex;align-items:flex-end;justify-content:center}
+.sh{background:var(--card);width:100%;max-width:640px;border-radius:18px 18px 0 0;max-height:92vh;overflow:auto;padding:14px 14px 0}
+.sh .bt{position:sticky;bottom:0;background:var(--card);display:flex;gap:8px;padding:10px 0 calc(10px + env(safe-area-inset-bottom,0px))}.sh .bt button{flex:1}
+#toast{position:fixed;left:50%;bottom:calc(88px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:#17262b;color:#fff;padding:9px 16px;border-radius:99px;z-index:99;display:none;max-width:90vw}
+.rep{background:#fff;color:#2b2420;border-top:5px solid #c2622f;border-radius:10px;padding:14px;font-size:13px}
+.rep h1{margin:0;text-align:center;font-size:21px;color:#8f4521}.rep .c{text-align:center;color:#7a6a60;margin:2px 0 8px}
+.rep h4{margin:12px 0 4px;color:#8f4521;border-bottom:2px solid #c2622f;font-size:13px}
+.rep table{width:100%;border-collapse:collapse}.rep td,.rep th{padding:4px 3px;border-bottom:1px solid #eadfd6;text-align:left}.rep .r{text-align:right}
+.rep tr.t td{font-weight:700;background:#fbefe7}.rep .kk{display:grid;grid-template-columns:1fr 1fr;gap:6px}.rep .kk div{border:1px solid #ecd9cc;border-radius:8px;padding:6px;text-align:center}.rep .kk b{display:block;font-size:15px}
+@media print{header,nav,.fab,.no-p,#toast{display:none!important}body{background:#fff;padding:0}main{padding:0;max-width:none}.rep{border-radius:0}@page{size:A4;margin:12mm}}
+</style></head><body>
+<header><b id="ttl"></b><div class="mp" id="mp"></div></header>
+<main id="app"></main><div id="md"></div><div id="toast"></div>
+<nav id="nv"></nav>
+<script>
+const $=s=>document.querySelector(s),pad=n=>String(n).padStart(2,'0'),uid=()=>Math.random().toString(36).slice(2,9)+Date.now().toString(36).slice(-3);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const num=v=>Number(v)||0,money=n=>Math.round(num(n)).toLocaleString('en-IN'),sum=(a,f=x=>x.a)=>a.reduce((t,x)=>t+num(f(x)),0);
+const nowM=()=>{const d=new Date();return d.getFullYear()+'-'+pad(d.getMonth()+1)},nowD=()=>nowM()+'-'+pad(new Date().getDate());
+const addM=(m,k)=>{let[y,mm]=m.split('-').map(Number);mm+=k;y+=Math.floor((mm-1)/12);mm=((mm-1)%12+12)%12+1;return y+'-'+pad(mm)};
+const lastD=m=>{const[y,mm]=m.split('-').map(Number);return m+'-'+pad(new Date(y,mm,0).getDate())};
+const mL=m=>{const[y,mm]=m.split('-').map(Number);return new Date(y,mm-1,1).toLocaleString('en-GB',{month:'short',year:'numeric'})};
+const dF=d=>{const[y,m,x]=d.split('-');return x+'/'+m+'/'+y},mO=d=>d.slice(0,7);
+const KEY='shantirNeer_v2';
+const fresh=()=>({s:{name:'Shantir Neer',cur:'৳',start:'2026-08',open:24204,rates:[{from:'2026-08',amt:5000}],
+ flats:'201 202 301 302 401 402 501 502 601 602 701 702 801 802 901 902'.split(' '),
+ slots:[{id:uid(),name:'Car Garage',rate:2000},...[1,2,3,4,5].map(i=>({id:uid(),name:'Honda '+i,rate:500}))],
+ cats:['Salary','Electric Bill','Water Bill','Moila Bill','Lift Service Fee','Internet','Security Gas Cylinder','Cleaning Materials','Generator Fuel','Repair & Maintenance','Other'],leave:10},
+ col:[],exp:[],funds:[],staff:[],lv:[]});
+let db;try{db=JSON.parse(localStorage.getItem(KEY))||fresh()}catch(e){db=fresh()}
+const save=()=>{try{localStorage.setItem(KEY,JSON.stringify(db))}catch(e){toast('Cannot save – storage blocked')}};
+let ui={tab:'home',m:nowM(),sub:''};
+const S=()=>db.s,cur=n=>S().cur+' '+money(n);
+const rate=m=>{let r=0;S().rates.slice().sort((a,b)=>a.from<b.from?-1:1).forEach(x=>{if(x.from<=m)r=x.amt});return r};
+const gen=a=>a.filter(x=>!x.fund);
+const closing=m=>S().open+sum(gen(db.col).filter(x=>x.d<=lastD(m)))-sum(gen(db.exp).filter(x=>x.d<=lastD(m)));
+const svc=(f,m)=>sum(db.col.filter(x=>x.t==='svc'&&x.f===f&&x.m===m));
+const dueTo=(f,m)=>{let r=0,k=S().start;while(k<=m){r+=rate(k);k=addM(k,1)}return r-sum(db.col.filter(x=>x.t==='svc'&&x.f===f&&x.m<=m))};
+const fundBal=id=>sum(db.col.filter(x=>x.fund===id))-sum(db.exp.filter(x=>x.fund===id));
+const toast=t=>{const e=$('#toast');e.textContent=t;e.style.display='block';clearTimeout(toast.t);toast.t=setTimeout(()=>e.style.display='none',2200)};
+function sheet(title,body,ok){
+ $('#md').innerHTML=`<div class="ov"><form class="sh"><h3>${title}</h3>${body}<div class="bt"><button type="button" id="cx">Cancel</button><button class="pri">Save</button></div></form></div>`;
+ $('#cx').onclick=close;const f=$('#md form');
+ f.onsubmit=e=>{e.preventDefault();const d=Object.fromEntries(new FormData(f));if(ok(d)!==false){save();close();render()}};}
+const close=()=>$('#md').innerHTML='';
+const fld=(n,l,v='',t='text',x='')=>`<label>${l}<input name="${n}" type="${t}" value="${esc(v)}" ${t==='number'?'inputmode="decimal" step="any"':''} ${x}></label>`;
+const sel=(n,l,o,v)=>`<label>${l}<select name="${n}">${o.map(([a,b])=>`<option value="${esc(a)}" ${a===v?'selected':''}>${esc(b)}</option>`).join('')}</select></label>`;
+const rowsOf=(list,mk)=>list.length?list.map(mk).join(''):'<div class="sub" style="padding:8px 0">Nothing yet.</div>';
+const fundOpts=()=>[['','General fund'],...db.funds.filter(f=>!f.closed).map(f=>[f.id,'Special fund: '+f.name])];
+
+function recv(pre={}){
+ const opts=[['','— choose —'],...S().flats.map(f=>[f,'Flat '+f]),...S().slots.map(x=>['P:'+x.name,x.name+' (parking)'])];
+ sheet('Receive money',
+  sel('who','From',opts,pre.f||'')+fld('a','Amount',pre.a||'','number','required')+fld('d','Date received',nowD(),'date','required')+
+  fld('m','Service charge is for month',ui.m,'month')+sel('fund','Goes to',fundOpts(),'')+fld('note','Note (optional)',''),
+  d=>{
+   const a=num(d.a);if(!a){alert('Enter amount');return false}
+   const r={id:uid(),d:d.d,a,note:d.note.trim(),fund:d.fund||'',t:'oth',f:'',m:''};
+   if(d.who.startsWith('P:')){r.t='park';r.f=d.who.slice(2)}
+   else if(d.who){r.t='svc';r.f=d.who;r.m=d.m||mO(d.d)}
+   else if(!d.fund&&!r.note){alert('Choose who paid, or write a note');return false}
+   if(db.col.some(x=>x.d===r.d&&x.t===r.t&&x.f===r.f&&x.a===r.a&&x.m===r.m&&x.fund===r.fund)&&!confirm('An identical receipt already exists. Add again?'))return false;
+   if(r.t==='park'&&db.col.some(x=>x.t==='park'&&x.f===r.f&&mO(x.d)===mO(r.d))&&!confirm(r.f+' already has a receipt this month. Add another?'))return false;
+   db.col.push(r);toast('Received '+cur(a))});
+}
+function spend(){
+ sheet('Add expense',sel('c','Category',S().cats.map(c=>[c,c]),S().cats[0])+fld('a','Amount','','number','required')+fld('d','Date paid',nowD(),'date','required')+sel('fund','Paid from',fundOpts(),'')+fld('note','Note / paid to',''),
+  d=>{const a=num(d.a);if(!a)return false;
+   if(db.exp.some(x=>x.d===d.d&&x.c===d.c&&x.a===a&&x.fund===d.fund)&&!confirm('An identical expense already exists. Add again?'))return false;
+   db.exp.push({id:uid(),d:d.d,c:d.c,a,note:d.note.trim(),fund:d.fund});toast('Saved')});
+}
+const del=(k,id)=>{if(confirm('Delete this entry?')){db[k]=db[k].filter(x=>x.id!==id);if(k==='staff')db.lv=db.lv.filter(l=>l.st!==id);save();render()}};
+function copyPrev(){
+ const p=addM(ui.m,-1),src=db.exp.filter(x=>mO(x.d)===p&&!x.fund);
+ if(!src.length)return toast('No expenses in '+mL(p));
+ if(!confirm('Copy '+src.length+' expenses from '+mL(p)+' into '+mL(ui.m)+'?'))return;
+ const dt=lastD(ui.m)<=nowD()?lastD(ui.m):nowD().slice(0,7)===ui.m?nowD():lastD(ui.m);
+ src.forEach(x=>{if(!db.exp.some(y=>mO(y.d)===ui.m&&y.c===x.c&&y.a===x.a&&!y.fund))db.exp.push({id:uid(),d:dt,c:x.c,a:x.a,note:x.note,fund:''})});
+ save();render();toast('Copied')}
+
+function vHome(){
+ const m=ui.m,c=sum(gen(db.col).filter(x=>mO(x.d)===m)),e=sum(gen(db.exp).filter(x=>mO(x.d)===m));
+ const un=S().flats.map(f=>({f,d:dueTo(f,m)})).filter(x=>x.d>0);
+ const fb=sum(db.funds.filter(f=>!f.closed),f=>fundBal(f.id));
+ const bk=db.bk?Math.floor((Date.now()-db.bk)/864e5):null;
+ return `${bk===null||bk>=30?`<div class="card" style="background:var(--amb-l);color:var(--amb)">⚠️ ${bk===null?'No backup yet.':'Last backup '+bk+' days ago.'} <b data-a="bk" style="text-decoration:underline">Download backup</b></div>`:''}
+ <div class="kp"><div class="w big"><small>Closing balance · ${mL(m)}</small><b>${cur(closing(m))}</b></div>
+ <div><small>Collected</small><b class="pos">${cur(c)}</b></div><div><small>Spent</small><b class="neg">${cur(e)}</b></div>
+ <div class="w"><small>Special funds (separate)</small><b>${cur(fb)}</b></div></div>
+ <div class="card"><h3>Not fully paid (${un.length}/${S().flats.length})</h3>${rowsOf(un,x=>`<div class="rw" data-a="rv" data-f="${esc(x.f)}" data-v="${x.d}"><div class="g"><b>Flat ${esc(x.f)}</b><small>${Math.round(x.d/Math.max(1,rate(m))*10)/10} month(s) due</small></div><div class="a neg">${cur(x.d)}</div></div>`)}</div>`}
+function vCol(){
+ const m=ui.m,r=rate(m),all=db.col.filter(x=>mO(x.d)===m).sort((a,b)=>a.d<b.d?1:-1);
+ return `<div class="card"><h3>Flats · ${cur(r)} each</h3><div class="grid">${S().flats.map(f=>{const p=svc(f,m),d=dueTo(f,m),ok=p>=r||d<=0;return `<button class="chip ${ok?'p':p>0?'h':'d'}" data-a="rv" data-f="${esc(f)}" data-v="${Math.max(0,Math.min(d,r-p))}">${esc(f)}<small>${ok?'paid':p>0?'part':'due'}</small></button>`}).join('')}</div></div>
+ <div class="card"><h3>Parking & garage</h3><div class="grid">${S().slots.map(x=>{const g=db.col.some(c=>c.t==='park'&&c.f===x.name&&mO(c.d)===m);return `<button class="chip ${g?'p':'d'}" data-a="rv" data-f="P:${esc(x.name)}" data-v="${x.rate}">${esc(x.name)}<small>${g?'received':money(x.rate)}</small></button>`}).join('')}</div></div>
+ <div class="card"><h3>Receipts · ${mL(m)} · ${cur(sum(all))}</h3>${rowsOf(all,x=>`<div class="rw"><div class="g"><b>${x.t==='svc'?'Flat '+esc(x.f):esc(x.f||x.note||'Other')}</b><small>${dF(x.d)}${x.t==='svc'?' · for '+mL(x.m):''}${x.fund?' · special fund':''}${x.note&&x.f?' · '+esc(x.note):''}</small></div><div class="a">${money(x.a)}</div><button class="x dng" data-a="del" data-k="col" data-id="${x.id}">✕</button></div>`)}</div>`}
+function vExp(){
+ const m=ui.m,l=db.exp.filter(x=>mO(x.d)===m).sort((a,b)=>a.d<b.d?1:-1);
+ return `<div class="row" style="margin-bottom:10px"><button data-a="cp">⧉ Copy last month's expenses</button></div>
+ <div class="card"><h3>Expenses · ${mL(m)} · ${cur(sum(gen(l)))}</h3>${rowsOf(l,x=>`<div class="rw"><div class="g"><b>${esc(x.c)}</b><small>${dF(x.d)}${x.fund?' · '+esc((db.funds.find(f=>f.id===x.fund)||{}).name||'fund'):''}${x.note?' · '+esc(x.note):''}</small></div><div class="a">${money(x.a)}</div><button class="x dng" data-a="del" data-k="exp" data-id="${x.id}">✕</button></div>`)}</div>`}
+function vRep(){
+ const m=ui.m,A=gen(db.col).filter(x=>mO(x.d)===m),E=gen(db.exp).filter(x=>mO(x.d)===m),open=closing(addM(m,-1)),cl=closing(m);
+ const by={};E.forEach(x=>by[x.c]=(by[x.c]||0)+x.a);
+ const ty=(t,l)=>{const z=A.filter(x=>x.t===t);return z.length?`<tr><td>${l}</td><td class="r">${money(sum(z))}</td></tr>`:''};
+ const ft=db.funds.filter(f=>!f.closed||db.col.some(x=>x.fund===f.id&&mO(x.d)===m)||db.exp.some(x=>x.fund===f.id&&mO(x.d)===m));
+ return `<div class="row no-p" style="margin-bottom:10px"><button class="pri" data-a="img">🖼 Save image</button><button data-a="prn">🖨 PDF / Print</button></div>
+ <div class="rep" id="rep"><h1>${esc(S().name)}</h1><div class="c">মাসিক আয়-ব্যয় হিসাব · Monthly Accounts · <b>${mL(m)}</b></div>
+ <div class="kk"><div>Opening / প্রারম্ভিক<b>${money(open)}</b></div><div>Closing / সমাপনী<b>${money(cl)}</b></div><div>Income / আয়<b>${money(sum(A))}</b></div><div>Expense / ব্যয়<b>${money(sum(E))}</b></div></div>
+ <h4>Income / আয়</h4><table>${ty('svc','Service charge / সার্ভিস চার্জ')}${ty('park','Parking & garage / পার্কিং')}${ty('oth','Other / অন্যান্য')}<tr class="t"><td>Total</td><td class="r">${money(sum(A))}</td></tr></table>
+ <h4>Expense / ব্যয়</h4><table>${Object.entries(by).sort((a,b)=>b[1]-a[1]).map(([k,v])=>`<tr><td>${esc(k)}</td><td class="r">${money(v)}</td></tr>`).join('')||'<tr><td>—</td><td></td></tr>'}<tr class="t"><td>Total</td><td class="r">${money(sum(E))}</td></tr></table>
+ <h4>Flats / ফ্ল্যাট (${money(rate(m))})</h4><table><tr><th>Flat</th><th class="r">Paid</th><th class="r">Total due</th></tr>${S().flats.map(f=>{const d=dueTo(f,m);return `<tr><td>${esc(f)}</td><td class="r">${money(svc(f,m))}</td><td class="r">${d>0?money(d):'✔'}</td></tr>`}).join('')}</table>
+ ${ft.length?`<h4>Special fund / বিশেষ তহবিল</h4><table>${ft.map(f=>`<tr><td>${esc(f.name)}</td><td class="r">${money(fundBal(f.id))}</td></tr>`).join('')}</table>`:''}</div>`}
+const MENU={lv:'🏖 Staff & leave',fd:'🎯 Special funds',io:'📊 Excel import / export',bk:'💾 Backup & restore',st:'⚙️ Settings'};
+function vMore(){
+ if(ui.sub)return `<button data-a="back" style="margin-bottom:10px">‹ Back</button>`+SUB[ui.sub]();
+ return `<div class="card">${Object.entries(MENU).map(([k,v])=>`<div class="rw" data-a="sub" data-k="${k}" style="min-height:50px"><div class="g"><b>${v}</b></div>›</div>`).join('')}</div>`}
+const SUB={
+ lv(){const y=ui.m.slice(0,4),days=l=>{const a=l.from<y+'-01-01'?y+'-01-01':l.from,b=l.to>y+'-12-31'?y+'-12-31':l.to;return b<a?0:Math.round((Date.parse(b)-Date.parse(a))/864e5)+1};
+  return `<div class="row" style="margin-bottom:10px"><button data-a="addSt">+ Staff</button><button class="pri" data-a="addLv">+ Leave</button></div>
+  <div class="card"><h3>Leave in ${y} (allowed ${S().leave})</h3>${rowsOf(db.staff,s=>{const u=sum(db.lv.filter(l=>l.st===s.id),days);return `<div class="rw"><div class="g"><b>${esc(s.name)}</b><small>${u} used · ${S().leave-u} left</small></div><button class="x dng" data-a="del" data-k="staff" data-id="${s.id}">✕</button></div>`})}</div>
+  <div class="card"><h3>Leave records</h3>${rowsOf(db.lv.slice().reverse(),l=>`<div class="rw"><div class="g"><b>${esc((db.staff.find(s=>s.id===l.st)||{}).name||'?')}</b><small>${dF(l.from)} → ${dF(l.to)}</small></div><button class="x dng" data-a="del" data-k="lv" data-id="${l.id}">✕</button></div>`)}</div>`},
+ fd(){return `<button class="pri" data-a="addFd" style="margin-bottom:10px">+ New special fund</button><div class="card">${rowsOf(db.funds,f=>`<div class="rw"><div class="g"><b>${esc(f.name)}</b><small>${f.closed?'closed':'open'} · collected ${money(sum(db.col.filter(x=>x.fund===f.id)))} · spent ${money(sum(db.exp.filter(x=>x.fund===f.id)))}</small></div><div class="a">${money(fundBal(f.id))}</div><button class="x" data-a="togFd" data-id="${f.id}">${f.closed?'Open':'Close'}</button></div>`)}</div><p class="sub">Collect into a fund with “Receive money → Goes to”. Pay from it with “Add expense → Paid from”. That amount is deducted from the fund, not from the main balance.</p>`},
+ io(){return `<div class="card"><h3>Templates (open in Excel)</h3><div class="row"><button data-a="tc">⬇ Collections</button><button data-a="te">⬇ Expenses</button></div></div>
+  <div class="card"><h3>Import filled file (.csv)</h3><p class="sub">In Excel use Save As → CSV. Duplicates are skipped.</p><div class="row"><button class="pri" data-a="ic">⬆ Collections</button><button class="pri" data-a="ie">⬆ Expenses</button></div></div>
+  <div class="card"><h3>Export this month</h3><button data-a="xm">⬇ ${mL(ui.m)} entries</button></div>`},
+ bk(){return `<div class="card"><div class="row"><button class="pri" data-a="bk">⬇ Download backup</button><button data-a="rs">⬆ Restore</button></div><p class="sub">Data lives only in this phone's browser. Download a backup every month and keep it in WhatsApp or Google Drive.</p></div><div class="card"><button class="dng" data-a="rst" style="width:100%">Erase everything</button></div>`},
+ st(){const s=S();return `<div class="card"><h3>Settings</h3>${[['Building name',s.name],['Currency',s.cur],['Opening balance (start of first month)',s.open],['Start month',s.start]].map(([l,v],i)=>`<label>${l}<input data-s="${i}" value="${esc(v)}" ${i==2?'inputmode="decimal"':''} ${i==3?'type="month"':''}></label>`).join('')}
+  <label>Service charge from ${mL(ui.m)} onward<input id="rt" inputmode="decimal" value="${rate(ui.m)}"></label>
+  <label>Flat numbers (space separated)<textarea id="fl" rows="2">${esc(s.flats.join(' '))}</textarea></label>
+  <label>Parking slots (one per line: name, rent)<textarea id="sl" rows="4">${esc(s.slots.map(x=>x.name+', '+x.rate).join('\n'))}</textarea></label>
+  <label>Expense categories (one per line)<textarea id="ct" rows="5">${esc(s.cats.join('\n'))}</textarea></label>
+  <label>Leave days per year<input id="lvd" inputmode="numeric" value="${s.leave}"></label><button class="pri" data-a="svs" style="width:100%">Save settings</button></div>`}};
+
+function render(){
+ $('#ttl').textContent=S().name;
+ $('#mp').innerHTML=`<button data-a="mp" data-k="-1">‹</button><span>${mL(ui.m)}</span><button data-a="mp" data-k="1">›</button>`;
+ const T=[['home','🏠','Home'],['col','💰','Collect'],['exp','🧾','Spend'],['rep','📄','Report'],['more','☰','More']];
+ $('#nv').innerHTML=T.map(([k,i,l])=>`<button data-a="tab" data-k="${k}" class="${ui.tab===k?'on':''}"><i>${i}</i>${l}</button>`).join('');
+ $('#app').innerHTML=({home:vHome,col:vCol,exp:vExp,rep:vRep,more:vMore}[ui.tab])()+(['home','col','exp'].includes(ui.tab)?`<button class="pri fab" data-a="${ui.tab==='exp'?'sp':'rv'}">+</button>`:'');
+}
+const dl=(n,t,ty='text/csv')=>{const a=document.createElement('a');a.href=URL.createObjectURL(new Blob(['\ufeff'+t],{type:ty+';charset=utf-8'}));a.download=n;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),500)};
+const csvRow=a=>a.map(v=>{v=String(v??'');return /[",\n]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v}).join(',');
+const parseCsv=t=>t.replace(/^\ufeff/,'').split(/\r?\n/).filter(l=>l.trim()).map(l=>l.split(/,(?=(?:[^"]*"[^"]*")*[^"]*$)/).map(c=>c.trim().replace(/^"|"$/g,'').replace(/""/g,'"')));
+function pick(cb,acc){const i=document.createElement('input');i.type='file';i.accept=acc;i.onchange=()=>{const r=new FileReader();r.onload=()=>cb(r.result);r.readAsText(i.files[0])};i.click()}
+const A={
+ tab:d=>{ui.tab=d.k;ui.sub='';render();scrollTo(0,0)},mp:d=>{ui.m=addM(ui.m,+d.k);render()},
+ rv:d=>recv({f:d.f,a:+d.v>0?d.v:''}),sp:spend,cp:copyPrev,del:d=>del(d.k,d.id),
+ sub:d=>{ui.sub=d.k;render()},back:()=>{ui.sub='';render()},
+ addSt:()=>sheet('Add staff',fld('n','Name','','text','required'),d=>{db.staff.push({id:uid(),name:d.n.trim()})}),
+ addLv:()=>db.staff.length?sheet('Add leave',sel('st','Staff',db.staff.map(s=>[s.id,s.name]),db.staff[0].id)+fld('from','From',nowD(),'date','required')+fld('to','To',nowD(),'date','required'),d=>{if(d.to<d.from){alert('End date is before start');return false}db.lv.push({id:uid(),st:d.st,from:d.from,to:d.to})}):toast('Add staff first'),
+ addFd:()=>sheet('New special fund',fld('n','Fund name (e.g. Lift repair)','','text','required'),d=>{db.funds.push({id:uid(),name:d.n.trim(),closed:false})}),
+ togFd:d=>{const f=db.funds.find(x=>x.id===d.id);f.closed=!f.closed;save();render()},
+ svs:()=>{const s=S(),v=[...document.querySelectorAll('[data-s]')].map(x=>x.value);
+  s.name=v[0].trim()||s.name;s.cur=v[1]||'৳';s.open=num(v[2]);if(/^\d{4}-\d{2}$/.test(v[3]))s.start=v[3];
+  const r=num($('#rt').value);if(r&&r!==rate(ui.m))s.rates=s.rates.filter(x=>x.from!==ui.m).concat({from:ui.m,amt:r});
+  s.flats=[...new Set($('#fl').value.split(/[\s,]+/).filter(Boolean))];
+  s.slots=$('#sl').value.split('\n').map(l=>l.split(',')).filter(a=>a[0].trim()).map(a=>{const n=a[0].trim();return{id:(s.slots.find(x=>x.name===n)||{}).id||uid(),name:n,rate:num(a[1])}});
+  s.cats=$('#ct').value.split('\n').map(x=>x.trim()).filter(Boolean);s.leave=num($('#lvd').value)||10;save();render();toast('Settings saved')},
+ bk:()=>{db.bk=Date.now();save();dl('shantir-neer-backup-'+nowD()+'.json',JSON.stringify(db),'application/json');render()},
+ rs:()=>pick(t=>{try{const d=JSON.parse(t);if(!d.s||!d.col)throw 0;if(confirm('Replace ALL current data with this backup?')){db=d;save();render();toast('Restored')}}catch(e){alert('Not a valid backup file')}},'.json'),
+ rst:()=>{if(confirm('Erase ALL data?')&&confirm('Really erase everything? This cannot be undone.')){db=fresh();save();ui.sub='';render()}},
+ tc:()=>dl('collections-template.csv',[csvRow(['date (YYYY-MM-DD)','type (svc / park / oth)','flat or slot name','amount','for month (YYYY-MM, svc only)','note']),csvRow(['2026-08-05','svc','201','5000','2026-08','']),csvRow(['2026-08-06','park','Honda 1','500','',''])].join('\n')),
+ te:()=>dl('expenses-template.csv',[csvRow(['date (YYYY-MM-DD)','category','amount','note']),csvRow(['2026-08-10','Electric Bill','14000','July bill'])].join('\n')),
+ ic:()=>pick(t=>{let n=0,k=0;parseCsv(t).slice(1).forEach(c=>{const[d,ty,f,a,m,note]=c;if(!/^\d{4}-\d{2}-\d{2}$/.test(d)||!num(a)||!['svc','park','oth'].includes(ty))return;const r={id:uid(),d,t:ty,f:f||'',a:num(a),m:ty==='svc'?(m||mO(d)):'',note:note||'',fund:''};
+   if(db.col.some(x=>x.d===r.d&&x.t===r.t&&x.f===r.f&&x.a===r.a&&x.m===r.m&&!x.fund))k++;else{db.col.push(r);n++}});save();render();toast(n+' added, '+k+' duplicate(s) skipped')},'.csv,.txt'),
+ ie:()=>pick(t=>{let n=0,k=0;parseCsv(t).slice(1).forEach(c=>{const[d,cat,a,note]=c;if(!/^\d{4}-\d{2}-\d{2}$/.test(d)||!num(a)||!cat)return;
+   if(db.exp.some(x=>x.d===d&&x.c===cat&&x.a===num(a)&&!x.fund))k++;else{db.exp.push({id:uid(),d,c:cat,a:num(a),note:note||'',fund:''});if(!S().cats.includes(cat))S().cats.push(cat);n++}});save();render();toast(n+' added, '+k+' duplicate(s) skipped')},'.csv,.txt'),
+ xm:()=>dl('entries-'+ui.m+'.csv',[csvRow(['type','date','item','amount','note']),...db.col.filter(x=>mO(x.d)===ui.m).map(x=>csvRow(['income',x.d,x.t==='svc'?'Flat '+x.f:x.f||'Other',x.a,x.note])),...db.exp.filter(x=>mO(x.d)===ui.m).map(x=>csvRow(['expense',x.d,x.c,x.a,x.note]))].join('\n')),
+ prn:()=>print(),
+ img:()=>{const go=()=>html2canvas($('#rep'),{scale:2,backgroundColor:'#fff'}).then(c=>c.toBlob(b=>{const f=new File([b],'report-'+ui.m+'.png',{type:'image/png'});if(navigator.canShare&&navigator.canShare({files:[f]}))navigator.share({files:[f]}).catch(()=>{});else{const a=document.createElement('a');a.href=URL.createObjectURL(b);a.download=f.name;a.click()}}));
+  if(window.html2canvas)return go();toast('Preparing image…');const s=document.createElement('script');s.src='https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js';s.onload=go;s.onerror=()=>toast('Needs internet once to make the image');document.head.appendChild(s)}};
+document.addEventListener('click',e=>{const b=e.target.closest('[data-a]');if(!b)return;const f=A[b.dataset.a];if(f){e.preventDefault();f(b.dataset)}});
+try{navigator.storage&&navigator.storage.persist&&navigator.storage.persist()}catch(e){}
+render();
+</script></body></html>
